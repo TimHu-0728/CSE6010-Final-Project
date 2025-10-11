@@ -2,4 +2,4 @@
 
 This is Gatech 25 fall CSE 6010 Final project repo.
 
-Member: Hanlong Liu, Minxuan Jin, Siying Liu, Ziyu Xiao
+Member: Hanlong Liu, Minxuan Jin, Siying Liu, Ziyu Xiao, Tianyang Hu.
